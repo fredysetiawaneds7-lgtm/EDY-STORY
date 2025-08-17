@@ -1,0 +1,431 @@
+style.css
+/* Kartu Nama */
+.kartu-nama {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #4ff380;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 50px;  /* lebih tebal */
+  border-bottom: 3px solid #e63946;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.kartu-nama .logo {
+  border-radius: 50%;
+  width: 100px;   /* lebih besar */
+  height: 100px;
+  object-fit: cover;
+  margin-right: 20px;
+  border: 3px solid #e63946;
+}
+
+.kartu-nama .info {
+  flex: 1;
+  text-align: left;
+}
+
+.kartu-nama .info h1 {
+  font-size: 2rem;   /* judul besar */
+  color: #e63946;
+  margin-bottom: 8px;
+}
+
+.kartu-nama .info p {
+  font-size: 1.1rem; /* lebih besar */
+  color: #444;
+}
+
+.kartu-nama .btn-wa {
+  background: #25d366;
+  color: white;
+  padding: 10px 25px;   /* dikurangi padding atas-bawah */
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+  line-height: 1.2;     /* teks lebih naik */
+  transition: 0.3s;
+  display: inline-flex;
+  align-items: center;  /* pastikan teks center */
+  justify-content: center;
+}
+.kartu-nama .btn-wa:hover {
+  background: #1da851;
+}
+
+.kartu-nama .btn-wa:hover {
+  background: #1da851;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  color: #333;
+  background: #fff;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url("GAMBAR\ 2.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+.btn {
+  background: #e63946;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #c1121f;
+}
+
+/* Section */
+section {
+  padding: 60px 20px;
+}
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* Profil */
+.profil p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+}
+
+/* Portfolio */
+.portfolio .grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Selalu 3 kolom, PC & HP */
+  gap: 15px;
+  margin-top: 20px;
+}
+.portfolio img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+.portfolio img:hover {
+  transform: scale(1.05);
+}
+
+
+
+/* Promo Section */
+.promo {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fff5f5;
+}
+
+.promo h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #e63946;
+  text-transform: uppercase;
+}
+
+.promo-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.promo-card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 300px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  position: relative;
+  transition: transform 0.3s;
+}
+.promo-card:hover {
+  transform: translateY(-8px);
+}
+
+.promo-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.label-diskon {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #e63946;
+  color: #fff;
+  padding: 8px 12px;
+  font-weight: bold;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+.promo-info {
+  padding: 20px;
+}
+
+.promo-info h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.price-old {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 1rem;
+}
+
+.price-new {
+  color: #e63946;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 8px 0 15px;
+}
+
+.btn-promo {
+  display: inline-block;
+  background: #e63946;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn-promo:hover {
+  background: #c92e3c;
+}
+
+/* Price List */
+.price-list {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+.price-list h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.price-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.price-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  width: 280px;
+  padding: 25px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.price-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.price-card h3 {
+  font-size: 1.5rem;
+  color: #e63946;
+  margin-bottom: 15px;
+}
+
+.price-card .price {
+  font-size: 1.8rem;
+  color: #111;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.price-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  text-align: left;
+}
+.price-card ul li {
+  margin: 8px 0;
+  color: #555;
+  padding-left: 20px;
+  position: relative;
+}
+.price-card ul li::before {
+  content: "✔";
+  color: #25d366;
+  position: absolute;
+  left: 0;
+}
+
+.btn-price {
+  display: inline-block;
+  background: #e63946;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn-price:hover {
+  background: #c92e3c;
+}
+
+/* Highlight paket populer */
+.price-card.popular {
+  border: 2px solid #e63946;
+  transform: scale(1.05);
+}
+
+/* Testimoni Section */
+.testimoni {
+  padding: 60px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.testimoni h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.testimoni-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.testimoni-card {
+  background: #f9f9f9;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  width: 280px;
+  padding: 25px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.testimoni-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.testimoni-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid lch(60.26% 80.99 137.14);
+}
+
+.testimoni-card h3 {
+  font-size: 1.2rem;
+  color: #08ac68;
+  margin-bottom: 10px;
+}
+
+.testimoni-card p {
+  font-size: 0.95rem;
+  color: #555;
+  font-style: italic;
+}
+
+
+/* Kontak */
+.kontak p {
+  margin-bottom: 10px;
+}
+.kontak .sosmed a {
+  color: #e63946;
+  text-decoration: none;
+  font-weight: bold;
+}
+.kontak .sosmed a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: #ccc;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+/* Fade-in Animations */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1s ease-out;
+}
+.fade-in.appear {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Footer */
+.footer {
+  background: #e63946;   /* warna merah tema */
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 1rem;
+  margin-top: 40px;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+.footer p {
+  margin: 0;
+  font-style: italic;
+}
